@@ -1,0 +1,3 @@
+# Keep validation scripts from dominating GitHub language statistics.
+scripts/check.ps1 linguist-vendored
+scripts/check.sh linguist-vendored
